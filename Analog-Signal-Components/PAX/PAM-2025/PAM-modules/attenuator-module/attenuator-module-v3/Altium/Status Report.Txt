@@ -1,0 +1,12 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [Free Documents]
+   Generated File[attenuator.TXT]
+   Generated File[attenuator.LDP]
+   Generated File[attenuator.DRR]
+
+
+Files Generated   : 3
+Documents Printed : 0
+
+Finished Output Generation At 3:42:04 PM On 12/10/2026
